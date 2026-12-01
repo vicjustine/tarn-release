@@ -21,7 +21,7 @@ class Window:
 def overlaps(a: Window, b: Window) -> bool:
     if a.berth != b.berth:
         return False
-    return a.start <= b.end and b.start <= a.end
+    return a.start < b.end and b.start < a.end
 
 
 def shifts_needed(total_minutes: int) -> int:
